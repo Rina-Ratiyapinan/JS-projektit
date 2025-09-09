@@ -1,0 +1,18 @@
+export default {
+  'component.globalHeader.event.empty': 'Oled vaadanud kõik sündmused.',
+  'component.globalHeader.event': 'Sündmus',
+  'component.globalHeader.help': 'Abi',
+  'component.globalHeader.message.empty': 'Oled vaadanud kõik sõnumid.',
+  'component.globalHeader.message': 'Sõnum',
+  'component.globalHeader.notification.empty': 'Oled vaadanud kõik teated.',
+  'component.globalHeader.notification': 'Teade',
+  'component.globalHeader.search.example1': 'Otsingu näide 1',
+  'component.globalHeader.search.example2': 'Otsingu näide 2',
+  'component.globalHeader.search.example3': 'Otsingu näide 3',
+  'component.globalHeader.search': 'Otsi',
+  'component.lorug.question.set': 'Küsimuste komplekt',
+  'component.noticeIcon.clear': 'Tühista',
+  'component.noticeIcon.cleared': 'Tühistatud',
+  'component.noticeIcon.empty': 'Ei ole teateid',
+  'component.noticeIcon.view-more': 'Vaata rohkem',
+};

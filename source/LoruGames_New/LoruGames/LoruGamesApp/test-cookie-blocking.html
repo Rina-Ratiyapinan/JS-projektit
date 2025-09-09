@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Cookie Blocking Test</title>
+    <script src="/cookie-blocker.js"></script>
+  </head>
+  <body>
+    <h1>Test Cookie Blocking</h1>
+    <p>Open DevTools Console to see blocked scripts</p>
+
+    <button onclick="testScripts()">Test Script Loading</button>
+    <button onclick="testCookies()">Test Cookie Access</button>
+
+    <div id="results"></div>
+
+    <script>
+      function testScripts() {
+        console.log('Testing script blocking...');
+
+        // These should be blocked
+        const blockedScripts = [
+          'https://apis.google.com/js/api.js',
+          'https://js.stripe.com/v3/',
+          'https://www.googletagmanager.com/gtag/js',
+          'https://accounts.google.com/gsi/client',
+        ];
+
+        blockedScripts.forEach((src) => {
+          const script = document.createElement('script');
+          script.src = src;
+          document.head.appendChild(script);
+        });
+      }
+
+      function testCookies() {
+        console.log('Current cookies:', document.cookie);
+        document.getElementById('results').innerHTML = `
+                <h3>Current Cookies:</h3>
+                <pre>${document.cookie || 'No cookies found'}</pre>
+            `;
+      }
+
+      // Test on load
+      window.onload = function () {
+        console.log('🧪 Cookie blocking test page loaded');
+        testCookies();
+      };
+    </script>
+  </body>
+</html>

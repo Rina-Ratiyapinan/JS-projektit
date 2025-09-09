@@ -1,0 +1,32 @@
+.news-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.news-banner-visible {
+  transform: translateY(0);
+}
+
+.news-banner .ant-alert {
+  border-radius: 0;
+  margin: 0;
+}
+
+.news-banner .ant-alert-message {
+  margin-bottom: 8px;
+}
+
+.news-banner .ant-alert-description {
+  margin: 0;
+}
+
+.news-banner .ant-alert-description p {
+  margin-bottom: 8px;
+  color: rgba(0, 0, 0, 0.65);
+}

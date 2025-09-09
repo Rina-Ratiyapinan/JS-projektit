@@ -1,0 +1,21 @@
+export default {
+  'component.globalHeader.faq.setTest.title': 'Kuidas ma saan küsimuste komplekti mängus testida?',
+  'component.globalHeader.faq.setTest':
+    '1. Õpetajaportaalis klõpsake vasakul nuppu Leia komplekt\n2. Valige küsimuste komplekt\n3. Klõpsake nuppu Jälgi või Kopeeri\n   - Valige "Jälgi", kui soovite kasutada originaalkomplekti\n   - Valige "Duplikaat", kui soovite komplekti koopiat, mida saate muuta\n4. Minge menüüst vasakul jaotisele Klassid\n5. Klõpsake nuppu Loo uus klass\n6. Nimetage oma klass, klõpsake nuppu Loo uus klass\n7. Leidke oma klass loendist, valige see, klõpsates avamiseks paremas veerus nuppu Ava\n8. Klõpsake tabeli ülaosas nuppu Küsimuste komplektid\n9. Märkige ruut vasakul teie valitud komplekti aktiveerimiseks klassis\n10. Kui olete soovitud komplektid aktiveerinud, klõpsake eelmisel Klassi loomisel loodud klassikoodi liitumiseks. Koodi saab leida lehekülje ülaosas klassi vaatelehel ja Klassid lehel koodi all paremal.\n11. Salvestage oma klassikood, kui soovite hiljem saata kutseid oma klassi!\n     Palju õnne! Olete nüüd valmis mängima!',
+  'component.globalHeader.faq.groupJoin.title': 'Kuidas ma saan liituda uue klassiga?',
+  'component.globalHeader.faq.groupJoin':
+    '1. Mängude leheküljel klõpsake vasakul nuppu Liitu klassiga\n2. Lisage kood ja klõpsake nuppu Liitu klassiga\n     Valmis, olete liitunud uue klassiga!\n     Klasside jaoks loodud koodid leiate õpetajaportaalist klasside leheküljelt koodi all paremal.',
+  'component.globalHeader.faq.exercise-create.title': 'Kuidas ma saan luua küsimuste komplekti?',
+  'component.globalHeader.faq.exercise-create':
+    '1. Õpetajaportaalist klõpsake vasakul nuppu Loo komplekt\n2. Täitke komplekti üksikasjad, kohustuslik on ainult pealkiri\n     - Menüüst Nähtav kõigile saate muuta, kas komplekt on nähtav kõigile või ainult teile\n     - Saate lisada ka silte. Silt lõpeb tühikuga või koma. Mitu sõna saab ühendada pikemaks sildiks sümbolitega _ ja -\n3. Lehekülje all saate lisada komplektiküsimusi\n4. Peate lisama vähemalt 4 küsimust ja täitma küsimuse ja õige vastuse\n     - Võite jätta valevastused tühjaks, need valitakse juhuslikult teie teiste küsimuste õigetest vastustest\n5. Klõpsake paremas veerus toimingute all nuppu Salvesta.\n     - Saate küsimusi muuta ja eemaldada igal ajal pärast nende loomist. Need leiate küsimuste rea paremas servas olevate toimingute alt\n6. Klõpsake lehe all nuppu Salvesta, kui olete piisavalt küsimusi lisanud\n     Hästi tehtud! Teie komplekt on nüüd valmis. Kui te ei ole komplekti nähtavuse seadeid muutnud ainult minule, saavad seda nüüd kõik kasutada komplektide lehe kaudu',
+  'component.globalHeader.faq.group-create.title': 'Kuidas ma saan luua klassi?',
+  'component.globalHeader.faq.group-create':
+    '1. Õpetajaportaalist minge vasakule jaotisse Klassid\n2. Klõpsake nuppu Loo uus klass \n3. Andke oma klassile nimi, klõpsake nuppu Loo klass\n     Teie klass on valmis!',
+  'component.globalHeader.faq.exercise-edit.title': 'Kuidas ma saan muuta oma küsimuste komplekte?',
+  'component.globalHeader.faq.exercise-edit':
+    '1. Õpetajaportaalis klõpsake vasakul nuppu Minu komplektid\n2. Leidke komplekt, mida soovite muuta, ja klõpsake paremal nuppu Muuda\n     - Saate muuta üksikute küsimuste komplekte ja kõiki komplekti üksikasju\n     - Saate küsimusi ja vastuseid vahetada\n3. Salvestage muudatused, kui olete valmis\n     Hästi tehtud, teie küsimuste komplekt on uuesti mänguvalmis!',
+  'component.globalHeader.faq.exercise-remove.title': 'Kuidas ma saan komplekti eemaldada?',
+  'component.globalHeader.faq.exercise-remove':
+    '1. Õpetajaportaalis klõpsake vasakul nuppu Minu komplektid\n2. Leidke komplekt, mida soovite eemaldada, klõpsake paremal nuppu Muuda ja muutke "Nähtav kõigile" Just minule\n3. Minge tagasi Minu komplektidesse ja klõpsake oma komplekti eemaldamiseks nuppu Eemalda\n4. Kinnitage, et soovite komplekti eemaldada, klõpsake OK\n     -      Kui eemaldasite oma komplekti, muutmata selle nähtavust ainult minule, saate selle ikkagi oma komplektide lehelt tagasi lisada, valides Küsi pärast oma komplekti valimist Jälgi.\n     Valmis, teie komplekt on nüüd eemaldatud teie komplektide loendist ja peidetud teistele kasutajatele',
+  };
+  

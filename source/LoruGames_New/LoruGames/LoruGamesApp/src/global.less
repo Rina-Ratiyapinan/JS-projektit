@@ -1,0 +1,624 @@
+@import 'antd/dist/reset.css';
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.colorWeak {
+  filter: invert(80%);
+}
+
+.ant-layout {
+  min-height: 100vh;
+}
+
+canvas {
+  display: block;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+}
+
+* {
+  font-family: 'Roboto', sans-serif;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+@media (max-width: @screen-xs) {
+  .ant-pro-basicLayout-content {
+    margin: 0px;
+  }
+
+  .ant-card-body {
+    padding: 12px !important;
+  }
+
+  .ant-table {
+    width: 100%;
+    overflow-x: visible !important;
+    padding: 0px !important;
+
+    &-thead > tr,
+    &-tbody > tr {
+      > th,
+      > td {
+        // white-space: pre;
+
+        > span {
+          display: block;
+        }
+      }
+    }
+  }
+}
+
+// FIX for emoji input appearing covered by buttons
+.ant-table {
+  z-index: 1 !important;
+  padding: 0px !important;
+}
+
+// 兼容IE11
+@media screen and(-ms-high-contrast: active), (-ms-high-contrast: none) {
+  body .ant-design-pro > .ant-layout {
+    min-height: 100vh;
+  }
+}
+
+//TODO clean, scc below is related to only a singular component
+
+// a:hover {
+//   background-color: yellow;
+// }
+
+.ant-list-item:hover {
+  background-color: #fdfdfd;
+}
+
+.site-back-top-basic {
+  color: rgba(64, 64, 64, 0.6);
+}
+
+#components-page-header-demo-content .image {
+  margin: 0 0 0 60px;
+  display: flex;
+  align-items: center;
+}
+
+#components-page-header-demo-content .ant-page-header-rtl .image {
+  margin: 0 60px 0 0;
+}
+
+#components-page-header-demo-content .example-link {
+  line-height: 24px;
+  margin-right: 16px;
+}
+
+[data-theme='compact'] #components-page-header-demo-content .example-link {
+  line-height: 20px;
+}
+
+#components-page-header-demo-content .example-link-icon {
+  margin-right: 8px;
+}
+
+[data-theme='compact'] #components-page-header-demo-content .example-link-icon {
+  width: 20px;
+  height: 20px;
+}
+
+#components-page-header-demo-content .ant-page-header-rtl .example-link {
+  float: right;
+  margin-right: 0;
+  margin-left: 16px;
+}
+
+#components-page-header-demo-content .ant-page-header-rtl .example-link-icon {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+.dynamic-delete-button {
+  cursor: pointer;
+  position: relative;
+  top: 4px;
+  font-size: 24px;
+  color: #999;
+  transition: all 0.3s;
+}
+
+.dynamic-delete-button:hover {
+  color: #777;
+}
+
+.dynamic-delete-button[disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+//# INFO TEMP Slack Feedback
+.styles__SlackFeedback-sc-1ifjbhw-0 {
+  bottom: 0.1vh !important;
+}
+
+.styles__Trigger-sc-1ifjbhw-7 {
+  background-color: white !important;
+  color: #1890ff !important;
+  &:extend(.unselectable);
+}
+
+//# TEMP Loru Games logo title override in the portal panel
+// .ant-pro-sider-menu-sider.light h1 {
+//   color: transparent !important;
+// }
+// .ant-pro-sider-menu-sider h1 { // INFO same as prev but for dark
+//   color: transparent !important;
+// }
+
+.unselectable {
+  -webkit-user-select: none;
+  /* Safari */
+  -moz-user-select: none;
+  /* Firefox */
+  -ms-user-select: none;
+  /* IE10+/Edge */
+  user-select: none;
+  /* Standard */
+}
+
+//--- START group view tabs ---
+.card-container p {
+  margin: 0;
+}
+
+.card-container {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.pay-button-container {
+  position: absolute;
+  z-index: 2;
+  right: 20px;
+  top: 20px;
+}
+
+@media (max-width: 768px) {
+  .pay-button-container {
+    position: relative;
+    right: auto;
+    top: auto;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+}
+
+.card-container > .ant-tabs-card .ant-tabs-content {
+  // height: 120px;
+  margin-top: -16px;
+}
+
+.card-container > .ant-tabs-card .ant-tabs-content > .ant-tabs-tabpane {
+  background: #fff;
+  // padding: 16px;
+}
+
+.card-container > .ant-tabs-card > .ant-tabs-nav::before {
+  display: none;
+}
+
+.card-container > .ant-tabs-card .ant-tabs-tab,
+[data-theme='compact'] .card-container > .ant-tabs-card .ant-tabs-tab {
+  border-color: transparent;
+  background: transparent;
+}
+
+.card-container > .ant-tabs-card .ant-tabs-tab-active,
+[data-theme='compact'] .card-container > .ant-tabs-card .ant-tabs-tab-active {
+  border-color: #fff;
+  background: #fff;
+}
+
+#components-tabs-demo-card-top .code-box-demo {
+  background: #f5f5f5;
+  overflow: hidden;
+  padding: 4px;
+}
+
+[data-theme='compact'] .card-container > .ant-tabs-card .ant-tabs-content {
+  // height: 120px;
+  margin-top: -8px;
+}
+
+[data-theme='dark'] .card-container > .ant-tabs-card .ant-tabs-tab {
+  border-color: transparent;
+  background: transparent;
+}
+
+[data-theme='dark'] #components-tabs-demo-card-top .code-box-demo {
+  background: #000;
+}
+
+[data-theme='dark'] .card-container > .ant-tabs-card .ant-tabs-content > .ant-tabs-tabpane {
+  background: #141414;
+}
+
+[data-theme='dark'] .card-container > .ant-tabs-card .ant-tabs-tab-active {
+  border-color: #141414;
+  background: #141414;
+}
+
+//--- END group view tabs ---
+
+.inner-card-container .ant-tabs-tab:first-child {
+  margin-left: 32px !important;
+}
+
+// -- END ADDED inner tabs
+
+/* Blur + Gray Scale */
+.game-card {
+  // -webkit-filter: grayscale(10%) blur(0);
+  // filter: grayscale(10%) blur(0);
+  // -webkit-transition: 0.3s ease-in-out;
+  // transition: 0.3s ease-in-out;
+  // background: #1abc9c;
+  // opacity: 1;
+  img {
+    -webkit-transition: 0.3s ease-in-out;
+    transition: 0.3s ease-in-out;
+  }
+
+  div {
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+  }
+}
+
+.game-card:hover {
+  img {
+    // -webkit-filter: grayscale(0%) blur(2px);
+    filter: grayscale(40%); // blur(3px) brightness(0.7);
+    opacity: 0.6;
+  }
+
+  div {
+    opacity: 1;
+  }
+}
+
+.game-card-no-sets {
+  background-color: #000000e0;
+  margin-top: -2vh;
+  width: 100%;
+  position: fixed;
+  height: 100%;
+  z-index: 10;
+
+  h1 {
+    padding-top: 30vh;
+    font-size: 4vw;
+    color: #efefef;
+  }
+}
+
+.group-view-header {
+  display: block;
+  box-sizing: border-box;
+  padding: 24px;
+  background-color: #fff;
+  margin: -24px;
+  width: 100%;
+
+  .group-view-title {
+    display: block;
+    width: 100%;
+    margin-bottom: 24px;
+    font-size: x-large;
+  }
+
+  .group-view-cards {
+    width: 100%;
+    display: block;
+  }
+}
+
+.invite-cards {
+  font-size: small;
+  background-color: #fff;
+  margin: -24px;
+  padding: 24px;
+  width: 100%;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+
+  // Title spans full width
+  h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+  }
+
+  //this is the most important info for new users
+  #invite-code {
+    border-radius: 8px;
+    border: 8px solid #5f91f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .invite-card {
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    box-shadow: 2px 2px 3px #00000040;
+    padding: 15px;
+    min-height: 145px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    h2 {
+      padding: 5px 5px 0 5px;
+      margin-bottom: 10px;
+      grid-column: unset;
+    }
+
+    div,
+    a {
+      padding: 0 5px;
+      display: block;
+      width: 100%;
+      position: relative;
+      margin-bottom: 1.3em;
+      word-break: break-all;
+    }
+
+    button {
+      display: block;
+      margin: auto;
+      background-color: #fefefe;
+      border-radius: 4px;
+      margin-top: auto;
+    }
+  }
+
+  .card-container {
+    border: 1px solid lightgray;
+    border-radius: 4px;
+    box-shadow: 2px 2px 3px #00000040;
+    padding: 15px;
+    min-height: 145px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    h2 {
+      padding: 5px 5px 0 5px;
+      margin-bottom: 10px;
+      grid-column: unset;
+    }
+
+    div,
+    a {
+      padding: 0 5px;
+      display: block;
+      width: 100%;
+      position: relative;
+      margin-bottom: 1.3em;
+      word-break: break-all;
+    }
+
+    button {
+      display: block;
+      margin: auto;
+      background-color: #fefefe;
+      border-radius: 4px;
+      margin-top: auto;
+    }
+  }
+
+  @media (max-width: @screen-xs) {
+    margin: -24px 0px 24px 0px;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+}
+
+/*
+  How do you feel styles
+*/
+.hdyf-container {
+  font-size: 3vmax;
+  span {
+    cursor: pointer;
+    border-radius: 20px;
+    border: 3px dashed #ffffff00;
+    vertical-align: middle;
+    padding-bottom: 7px;
+    &:hover {
+      border: 3px dashed lightblue;
+      background-color: bisque;
+    }
+  }
+}
+.gridi-emoji {
+  font-size: x-large;
+  position: relative;
+  top: 0px;
+  left: 8px;
+  text-align: center;
+}
+//naem tag in grid component column
+.ant-table-wrapper .ant-table-thead > tr > th {
+  padding: 0px;
+}
+
+// .ant-table-column-sorters{
+
+//   height:  100%;
+//   display: flex;
+//   align-items: flex-start;
+// }
+.gridi-emoji-email {
+  top: 0px;
+  height: 100%;
+  vertical-align: top;
+}
+/*
+===============================
+*/
+
+@media (max-width: 768px) {
+  #components-page-header-demo-content .image {
+    flex: 100%;
+    margin: 24px 0 0;
+  }
+
+  .group-view-header {
+    padding: 15px;
+    margin: -15px;
+
+    .group-view-title {
+      margin-bottom: 15px;
+      font-size: large;
+    }
+  }
+
+  .invite-cards {
+    padding: 15px;
+    font-size: x-small;
+    width: 100%;
+    margin: -15px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+
+    & > h2 {
+      margin-left: 0;
+      font-size: 1em;
+    }
+
+    .invite-card {
+      display: block;
+      width: 100%;
+      box-shadow: none;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 15px 5px 0px;
+      margin: 0px;
+      border-top: none;
+      min-height: auto;
+
+      & > * {
+        flex: 1;
+      }
+
+      a {
+        flex: 2;
+        margin: auto;
+      }
+
+      h2 {
+        flex: 3;
+      }
+
+      button {
+        flex: 1;
+      }
+    }
+  }
+}
+
+// TEMP HACK fixing fonts
+// * {
+//   font-family: 'Nunito' !important;
+//   // font-size: 16px;
+// }
+
+// html {
+//   --scrollbarBG: #CFD8DC;
+//   --thumbBG: #90A4AE;
+// }
+// body::-webkit-scrollbar {
+//   width: 11px;
+// }
+// // body {
+// //   scrollbar-width: thin;
+// //   scrollbar-color: var(--thumbBG) var(--scrollbarBG);
+// // }
+// body::-webkit-scrollbar-track {
+//   background: #CFD8DC;
+// }
+// body::-webkit-scrollbar-thumb {
+//   background-color: #90A4AE ;
+//   border-radius: 6px;
+//   border: 3px solid #CFD8DC;
+// }
+
+emoji-picker {
+  position: absolute;
+  z-index: 10;
+  right: 0px;
+  --background: #fafafa;
+  // --num-columns: 6;
+  // --emoji-size: 3rem;
+  // --background: gray;
+}
+
+.custom-menu .ant-menu-item {
+  margin-right: auto;
+  margin-left: 0;
+}
+
+.white-text-select .ant-select-selection-item {
+  color: #fafafa !important;
+}
+
+.white-text-select .ant-select-selector {
+  color: #fafafa !important;
+}
+
+.ant-carousel {
+  width: 100%;
+  text-align: center !important;
+  justify-content: center;
+}
+// only mobile, fix
+
+// creating more space for the content on mobile, to minimize breaking elements caused by the UI migration
+@media (max-width: 768px) {
+  .ant-pro-page-container-children-container {
+    padding-inline: 0px !important;
+  }
+  .ant-pro-card-body {
+    padding-inline: 8px !important;
+  }
+}

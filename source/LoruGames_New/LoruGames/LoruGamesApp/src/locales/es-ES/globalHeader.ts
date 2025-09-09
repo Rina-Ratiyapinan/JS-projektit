@@ -1,0 +1,18 @@
+export default {
+  'component.globalHeader.event.empty': 'Has visto todos los eventos.',
+  'component.globalHeader.event': 'Evento',
+  'component.globalHeader.help': 'Ayuda',
+  'component.globalHeader.message.empty': 'Has visto todos los desorden.',
+  'component.globalHeader.message': 'Mensaje',
+  'component.globalHeader.notification.empty': 'Has visto todas las notificaciones.',
+  'component.globalHeader.notification': 'Notificación',
+  'component.globalHeader.search.example1': 'Ejemplo de búsqueda 1',
+  'component.globalHeader.search.example2': 'Ejemplo de búsqueda 2',
+  'component.globalHeader.search.example3': 'Ejemplo de búsqueda 3',
+  'component.globalHeader.search': 'Buscar',
+  'component.lorug.question.set': 'Conjunto de preguntas', 
+  'component.noticeIcon.clear': 'Eliminar', 
+  'component.noticeIcon.cleared': 'Remoto',
+  'component.noticeIcon.empty': 'No Notificaciones',
+  'component.noticeIcon.view-more': 'Ver más',
+};

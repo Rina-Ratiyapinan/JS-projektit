@@ -1,0 +1,20 @@
+export default {
+  'component.globalHeader.faq.setTest.title': 'Miten pääsen kokeilemaan kysymyssettiä pelissä?',
+  'component.globalHeader.faq.setTest':
+    '1. Opeportaalissa klikkaa vasemmalta Hae kysymyssettejä\n2. Valitse kysymyssetti\n3. Paina Seuraa tai Monista painiketta\n   -Valitse "Seuraa" jos haluat käyttää vain alkuperäistä settiä\n   -Valitse "Monista" jos haluat oman muokattavan kopion setistä\n4. Siirry Ryhmät sivulle vasemmasta valikosta\n5. Klikkaa Luo ryhmä painiketta\n6. Anna ryhmällesi nimi, klikkaa Luo ryhmä\n7. Valitse luomasi ryhmä taulukosta painamalla Avaa oikeasta reunasta\n8. Uudella sivulla klikkaa taulukon yläpuolella olevasta Kysymyssetit välilehdestä\n9. Klikkaamalla haluamasi setin vasemmalla puolella olevasta laatikosta settisi tulee aktiiviseksi ryhmällesi\n10. Kun haluamasi setit on aktivoitu, klikkaa ryhmäkoodia liittyäksesi uuteen ryhmääsi. Koodi näkyy ryhmälistassa oikealla ja kysymyssetin tiedoissa sivun yläosassa\n11. Ota ryhmäkoodi talteen jos haluat jakaa ryhmäsi myöhemmin!\n     Onnitellut! Ei muuta kun pelaamaan!',
+  'component.globalHeader.faq.groupJoin.title': 'Kuinka liityn uuteen ryhmään?',
+  'component.globalHeader.faq.groupJoin':
+    '1. Pelit sivulla klikkaa Liity ryhmään vasemmalta ylhäällä\n2. Syötä saamasi ryhmäkoodi, paina Liity\n     Valmis, olet liittynyt uuteen ryhmään!\n     Löydät luomasi ryhmän koodin Opeportaalin Ryhmät sivulta ryhmälistasta oikealta Koodi kohdan alta',
+  'component.globalHeader.faq.exercise-create.title': 'Miten luon setin?',
+  'component.globalHeader.faq.exercise-create':
+    '1. Opeportaalissa klikkaa vasemmalta Luo Kysymyssetti\n2. Täytä Kysymyssetin tiedot, vain otsikko on pakollinen\n     -Julkisuus-valikosta voit muuttaa setin yksityiseksi, jolloin muut käyttäjät eivät näe sitä\n     - Voit myös lisätä tageja. Yksi tagi loppuu välilyönnillä tai pilkulla. Voit yhdistää samassa tagissa sanoja esim. _ ja - merkeillä\n3. Sivun alaosasta saat lisättyä kysymyksiä settiin\n4. Lisää vähintään neljä kysymystä, täytä ainakin Kysymys ja Oikea vastaus \n     - Voit jättää väärät vastaukset tyhjiksi jos haluat, ne täydennetään automaattisesti muiden kysymysten oikeista vastauksista\n5. Klikkaa Tallenna oikealta Toiminnot-kohdan alta.\n     - Voit muokata tai poistaa kysymyksiä missä vaiheessa tahansa kun kysymys on luotu. Nämä valinnat löytyvät Toiminnot-kohdan alta\n6. Klikkaa Tallenna sivun alaosasta kun olet lisännyt tarpeeksi kysymyksiä\n     Hienoa! Kysymyssettisi on valmis. Jos et muuttanut settisi julkisuusasetuksia, se on nyt kaikkien käytettävissä Hae kysymyssettejä-sivulla',
+  'component.globalHeader.faq.group-create.title': 'Miten luon ryhmän?',
+  'component.globalHeader.faq.group-create':
+    '1. Opeportaalissa siirry Ryhmät sivulle\n2. Klikkaa Luo Ryhmä painiketta\n3. Anna nimi, klikkaa Luo Ryhmä\n     Ryhmäsi on valmis!',
+  'component.globalHeader.faq.exercise-edit.title': 'Miten muokkaan kysymyssettejäni?',
+  'component.globalHeader.faq.exercise-edit':
+    '1. Opeportaalissa valitse Omat kysymyssetit vasemmalta\n2. Hae listasta setti jota haluat muokata ja klikkaa oikealta Muokkaa\n     - Voit muokata yksittäisiä kysymyksiä ja kaikkia setin tietoja\n     - Voit myös vaihtaa kysymyksen ja oikean vastauksen paikkaa\n3. Tallenna muutokset kun olet valmis\n     Hienoa, kysymyssettisi on taas pelikunnossa!',
+  'component.globalHeader.faq.exercise-remove.title': 'Miten poistan kysymyssetin?',
+  'component.globalHeader.faq.exercise-remove':
+    '1. Opeportaalissa valitse Omat kysymyssetit vasemmalta\n2. Hae listasta setti jonka haluat poistaa, valitse oikealta Muokkaa ja klikkaa Julkisuus-kohdasta Yksityinen\n3. Palaa takaisin Omat kysymyssetit-osioon ja klikkaa oikealta Poista\n4. Vahvista että haluat varmasti poistaa setin, klikkaa OK\n     - Jos poistit settisi piilottamatta sitä, saat sen takaisin omalle settilistallesi Hae kysymyssettejä-osiosta kun klikkaat setin valinnan jälkeen Seuraa\n     Valmis, settisi piilossa muilta käyttäjiltä ja poistettu!',
+};

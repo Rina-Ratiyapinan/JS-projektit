@@ -1,0 +1,18 @@
+export default {
+  'component.globalHeader.event.empty': 'Olet nähnyt kaikki tapahtumat.',
+  'component.globalHeader.event': 'Tapahtuma',
+  'component.globalHeader.help': 'Tuki',
+  'component.globalHeader.message.empty': 'Olet lukenut kaikki viestit.',
+  'component.globalHeader.message': 'Viesti',
+  'component.globalHeader.notification.empty': 'Olet nähnyt kaikki ilmoitukset.',
+  'component.globalHeader.notification': 'Ilmoitus',
+  'component.globalHeader.search.example1': 'Hakuesimerkki 1',
+  'component.globalHeader.search.example2': 'Hakuesimerkki 2',
+  'component.globalHeader.search.example3': 'Hakuesimerkki 3',
+  'component.globalHeader.search': 'Haku',
+  'component.lorug.question.set': 'Kysymyssetti',
+  'component.noticeIcon.clear': 'Poista',
+  'component.noticeIcon.cleared': 'Poistettu',
+  'component.noticeIcon.empty': 'Ei ilmoituksia',
+  'component.noticeIcon.view-more': 'Näytä lisää',
+};

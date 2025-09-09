@@ -1,0 +1,59 @@
+@import 'antd/dist/reset.css';
+
+.main {
+  width: 368px;
+  margin: 0 auto;
+  @media screen and (max-width: @screen-sm) {
+    width: 95%;
+  }
+  svg{
+    margin-top: 6px;
+  }
+
+  .icon {
+    margin-left: 16px;
+    color: rgba(0, 0, 0, 0.2);
+    font-size: 24px;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: color 0.3s;
+
+    &:hover {
+      color: @primary-color;
+    }
+  }
+
+  .other {
+    margin-top: 24px;
+    line-height: 22px;
+    text-align: left;
+
+    .register {
+      float: right;
+      font-size: 18px;
+      span {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  :global {
+    .antd-pro-login-submit {
+      width: 100%;
+      margin-top: 24px;
+    }
+  }
+}
+
+.bigButton {
+  background-color: rgb(255,236,61);
+  border-radius: 8px;
+  color: rgb(0, 71, 79);
+  box-shadow: 5px 5px 10px rgba(0,0,0,0.4);
+}
+.bigButton:hover {
+  background-color: rgb(255,236,61);
+  transform: scale(1.1);
+  box-shadow: 5px 5px 20px rgba(0,0,0,0.3);;
+  transition: 2s;
+}

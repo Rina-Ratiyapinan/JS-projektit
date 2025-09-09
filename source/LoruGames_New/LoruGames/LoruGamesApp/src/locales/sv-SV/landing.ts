@@ -1,0 +1,33 @@
+export default {
+  'landing.play': 'SPELA',
+  'landing.signIn': 'Logga in',
+  'landing.youAssign': 'Läraren tilldelar övningar,',
+  'landing.studentsPlay': 'Studenter spelar spel',
+  'landing.getStarted': 'Komma igång',
+  'landing.instructions.step1':'Registrera dig och skapa eller välj övningar',
+  'landing.instructions.step2':'Studenter slutför övningar i roliga spel',
+  'landing.instructions.step3':'Övervaka och stödja lärandet!',
+  'landing.ItsFree': "Gratis att spela (lära dig!)",
+  'landing.reportsAsPaid': "Vår intäktsgenerering är baserad på gratis användning av de viktigaste funktionaliteterna som behövs för att lärare och elev ska börja lära sig när de spelar. Vi erbjuder Loru Games -premium med fler spel och mer synlighet i lärande rapporter.",
+  'landing.fromTeachers': 'Från lärare till lärare!',
+  'landing.toTeachers': "Adaptivt lärande för alla nivåer av elever, flera färdighetsnivåer för spel, lärarcentrerad lärarportal för enkel klass och träningsledning! Vårt team inkluderar flera lärare som garanterar att lärarens perspektiv och inlärningsaspekten prioriteras! ",
+  'landing.adaptiveLearning': 'Adaptivt lärande, lärarskapade frågeställningar och många fler funktioner designade av lärare.',
+  'landing.coppaFerpa': 'COPPA, FERPA och GDPR -kompatibla',
+  'landing.gdpr': 'Vi tar datasekretess på allvar och samlar faktiskt bara det nakna minimum. Loru -spel är säkert att använda i skolor runt om i världen. Läs mer i vår integritetspolicy! ',
+  'landing.safeToUse': 'Säkert att använda för skolor runt om i världen.',
+  'landing.readMore': 'Läs mer...',
+  'landing.tryLoruBot' : 'Vill du försöka själv? Testa vår klassiska Lorubot här!',
+  'landing.lorubotInstructins' : "Klicka på skärmen för att få boten att klaffa den är vingar och få lite höjd! Tryck på rätt svarblock när de visas! Du förlorar hjärtan genom att slå hinder, fel svar eller gå utanför skärmen. Sikta på hög poäng, medan du lär dig!",
+  'landing.tryGames': 'Ta en titt på några av våra andra spel!',
+  'landing.signUpAndCreate': 'Registrera dig och skapa eller välj frågor.',
+  'landing.studentsAnswer': 'Studenter svarar på frågorna i roliga spel',
+  'landing.monitorLearning': 'Övervaka deras lärande!',
+  'landing.joinAmbassador': 'Gå med i Global Loru Games Ambassador -programmet!',
+  'landing.powerOfGames': 'Kraft av spel i lärande',
+  'landing.weUseCookies': 'Vi använder minimala kakor för att säkerställa att vi ger dig den bästa upplevelsen på vår webbplats med ditt samtycke. Samtycker du?',
+  'landing.privacyPolicy': 'Integritetspolicy',
+  'landing.cookieNotice' : 'Kakmeddelande',
+  //
+  'landing.privacyLink' : './privacy'
+};
+

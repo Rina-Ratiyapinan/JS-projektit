@@ -1,0 +1,18 @@
+export default {
+  'component.globalHeader.event.empty': 'Du har sett alle hendelser.',
+  'component.globalHeader.event': 'Hendelse',
+  'component.globalHeader.help': 'Hjelp',
+  'component.globalHeader.message.empty': 'Du har sett alle meldinger.',
+  'component.globalHeader.message': 'Melding',
+  'component.globalHeader.notification.empty': 'Du har sett alle varsler.',
+  'component.globalHeader.notification': 'Varsel',
+  'component.globalHeader.search.example1': 'Søkeeksempel 1',
+  'component.globalHeader.search.example2': 'Søkeeksempel 2',
+  'component.globalHeader.search.example3': 'Søkeeksempel 3',
+  'component.globalHeader.search': 'Søk',
+  'component.lorug.question.set': 'Spørsmålsett',
+  'component.noticeIcon.clear': 'Fjern',
+  'component.noticeIcon.cleared': 'Fjernet',
+  'component.noticeIcon.empty': 'Ingen varsler',
+  'component.noticeIcon.view-more': 'Vis mer',
+};

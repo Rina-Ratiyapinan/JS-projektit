@@ -1,0 +1,40 @@
+.mcs-container {
+    display: 'flex';
+    margin: 20px 0px;
+}
+.mcs-item {
+    border-radius: 3px;
+    font-size: large;
+    width: 12%;
+    margin-right: 1%;
+    min-width: 170px;
+    height: 45px;
+    margin-bottom: 1%;
+    border-color: lightgray;
+    opacity: 0.6;
+    color: white;
+    font-weight: normal;
+    text-transform: capitalize;
+
+    text-overflow: ellipsis;
+    overflow: hidden;
+    span {
+        display: inline;
+    }
+}
+.mcs-item:hover {
+    transform: translateY(2px);
+    color: white;
+    box-shadow: 2px 2px 5px #00000040;
+    transition: 500;
+    opacity: 1;
+}
+
+@media screen and (max-width: 800px ) {
+    .mcs-item {
+       font-size: small;
+       height: 35px;
+       width: 8%;
+       min-width: fit-content;
+    }    
+}
